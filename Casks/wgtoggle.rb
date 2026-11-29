@@ -4,7 +4,7 @@ cask "wgtoggle" do
 
   url "https://github.com/ppodolak/wgtoggle/releases/download/v#{version}/WGToggle-#{version}.dmg"
   name "WGToggle"
-  desc "Menu bar app for running multiple WireGuard tunnels at once"
+  desc "Menu bar app for running multiple WireGuard and OpenVPN tunnels at once"
   homepage "https://github.com/ppodolak/wgtoggle"
 
   livecheck do
