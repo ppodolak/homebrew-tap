@@ -1,6 +1,6 @@
 cask "wgtoggle" do
-  version "1.15.0"
-  sha256 "c7aa941cb833082db00fc915e04e24d5be464c2484e078fd7dbe1a1ebc921408"
+  version "1.16.0"
+  sha256 "c9ea67bc81c5f3615998d3dccf5bb3eb3e0459bc742a30281dcc58891682f3c9"
 
   url "https://github.com/ppodolak/wgtoggle/releases/download/v#{version}/WGToggle-#{version}.dmg"
   name "WGToggle"
@@ -12,7 +12,7 @@ cask "wgtoggle" do
     strategy :github_latest
   end
 
-  depends_on formula: "wireguard-tools"
+  depends_on formula: "wireguard-go"
   depends_on macos: :ventura
 
   app "WGToggle.app"
