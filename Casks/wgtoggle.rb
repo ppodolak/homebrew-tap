@@ -1,6 +1,6 @@
 cask "wgtoggle" do
-  version "1.21.0"
-  sha256 "640f8ec52cff1a9fc253bc5a2b366be720c18b4627fbccb338fae1551b5416a5"
+  version "1.22.0"
+  sha256 "4d7fcf04fc8205864f5542f6c9848c1f6acfc058564c3064dba2b769cecc69eb"
 
   url "https://github.com/ppodolak/wgtoggle/releases/download/v#{version}/WGToggle-#{version}.dmg"
   name "WGToggle"
