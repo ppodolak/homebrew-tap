@@ -1,25 +1,25 @@
 class Outpost < Formula
   desc "Terminal client for Inbox: team chat and the shared help desk"
   homepage "https://github.com/ppodolak/outpost"
-  version "0.5.0"
+  version "0.5.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ppodolak/outpost/releases/download/v0.5.0/outpost-aarch64-apple-darwin.tar.xz"
-      sha256 "7b94601837848b82e2d63af4be9296bebff1284cdf25f16702bc3d1b9f2cb18f"
+      url "https://github.com/ppodolak/outpost/releases/download/v0.5.1/outpost-aarch64-apple-darwin.tar.xz"
+      sha256 "efca3ac44cb11b2e21b88a0dc0ce6c5cb8a9472a86277fdaa1d73d52034b8a79"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ppodolak/outpost/releases/download/v0.5.0/outpost-x86_64-apple-darwin.tar.xz"
-      sha256 "ce06dee285bb66be2665a46a128fb4fe218f3420177dcb1868e676a0c2932baa"
+      url "https://github.com/ppodolak/outpost/releases/download/v0.5.1/outpost-x86_64-apple-darwin.tar.xz"
+      sha256 "bab275b5c7fc6a0b001c71f6d49a4ad6c76d7532dbaa76378066eb48cc42ae2c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ppodolak/outpost/releases/download/v0.5.0/outpost-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "ef2cfb4b33d9ed1b075779f2fbbee12a64bc91da825fe039965f09d3a3f4ba50"
+      url "https://github.com/ppodolak/outpost/releases/download/v0.5.1/outpost-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "40212e067a3f16624cb691a5ce93f24719cf5e15cbe987512a6547f1866ca6c9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ppodolak/outpost/releases/download/v0.5.0/outpost-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "16eaee70e42cbcd2ea7b118d4b9b1ab310bc3ed158eb51658b3c539bda0e218c"
+      url "https://github.com/ppodolak/outpost/releases/download/v0.5.1/outpost-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "ca7de7d26cf648635caefc17c060a22368a70c961d68a6a25c64e38741510ed0"
     end
   end
   license "MIT"
