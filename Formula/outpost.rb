@@ -1,25 +1,25 @@
 class Outpost < Formula
   desc "Terminal client for Inbox: team chat and the shared help desk"
   homepage "https://github.com/ppodolak/outpost"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ppodolak/outpost/releases/download/v0.1.0/outpost-aarch64-apple-darwin.tar.xz"
-      sha256 "72745ff0ea97a0577f9d79d6193adf81fe63ccf2e5681ee3ec22060c9ffe9c01"
+      url "https://github.com/ppodolak/outpost/releases/download/v0.2.0/outpost-aarch64-apple-darwin.tar.xz"
+      sha256 "4dd0ebe606a6a9b8b6aa5b3b5f78a6ce886f27752ab2fbb0535b52f5a325df90"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ppodolak/outpost/releases/download/v0.1.0/outpost-x86_64-apple-darwin.tar.xz"
-      sha256 "1b6a952debe1fdbc6293b7f0114352e342eb4f241cd915d628b6779184544de4"
+      url "https://github.com/ppodolak/outpost/releases/download/v0.2.0/outpost-x86_64-apple-darwin.tar.xz"
+      sha256 "232f80b92b2157e2e00e35297f6b14fe05627a184276df999b8d3137b6c5c17e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ppodolak/outpost/releases/download/v0.1.0/outpost-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "fa0dc02abf251efa8f453eccc44e102a8a4200b13e580947627c95668cb0fc9a"
+      url "https://github.com/ppodolak/outpost/releases/download/v0.2.0/outpost-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "850d5a42efa6cef4640cf5b6463e12e9982af92d14bdc6929c7e2c10f61e09af"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ppodolak/outpost/releases/download/v0.1.0/outpost-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "3639546c886edbaf05a3c3bf08bf5a914bde0423a8e7f0b2bfe91135641a6ffc"
+      url "https://github.com/ppodolak/outpost/releases/download/v0.2.0/outpost-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "b62ea419d2ee2baeda050ce5c1c74887bcf1cb6e2e9f6fc523fc87db81f58823"
     end
   end
   license "MIT"
@@ -33,6 +33,7 @@ class Outpost < Formula
     "aarch64-unknown-linux-musl-dynamic": {},
     "aarch64-unknown-linux-musl-static":  {},
     "x86_64-apple-darwin":                {},
+    "x86_64-pc-windows-gnu":              {},
     "x86_64-unknown-linux-gnu":           {},
     "x86_64-unknown-linux-musl-dynamic":  {},
     "x86_64-unknown-linux-musl-static":   {},
